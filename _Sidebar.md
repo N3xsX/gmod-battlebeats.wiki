@@ -27,3 +27,4 @@
   * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
   * [excludedTracks](https://github.com/N3xsX/gmod-battlebeats/wiki/excludedTracks)
   * [npcTrackMappings](https://github.com/N3xsX/gmod-battlebeats/wiki/npcTrackMappings)
+  * [trackToPack](https://github.com/N3xsX/gmod-battlebeats/wiki/npcTrackMappings)
