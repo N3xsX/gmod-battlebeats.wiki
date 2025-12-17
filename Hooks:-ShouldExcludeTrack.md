@@ -8,6 +8,7 @@
 - **Return Value:**  
   - `true` – explicitly exclude this track  
   - `false` – explicitly include this track, ignoring core exclusions  
+  - `nil` – defer to default logic
 
 - **Description:**  
 Called when BattleBeats is building the list of available tracks. Use this hook to override the default exclusion logic for specific tracks, e.g to include tracks that would normally be filtered out or exclude tracks based on custom conditions  
