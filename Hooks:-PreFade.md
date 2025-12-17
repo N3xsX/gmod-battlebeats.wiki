@@ -11,6 +11,7 @@
   - `table` – allows overriding fade parameters:  
     - `volume` (`number`) – new volume for the track (0–2)  
     - `fadeTime` (`number`) – new fade duration (0–10)  
+  - `nil` – defer to default logic
 
 - **Description:**  
 Called just before a track begins fading. You can override volume or fade duration, or cancel the fade entirely  
