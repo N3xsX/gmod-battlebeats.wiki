@@ -19,7 +19,7 @@ Only entries with the value `true` are considered valid exclusions
 
 ---
 
-### Example Content
+### Example Content (json)
 
 ```json
 {
