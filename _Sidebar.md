@@ -15,3 +15,7 @@
     * [PrePlayTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PrePlayTrack)
     * [OnTrackEnded](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackEnded)
     * [OnTrackError](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackError)
+  * **NPC Tracks**
+    * [SelectNPCTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-SelectNPCTrack)
+    * [GetNPCTrackMappings](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-GetNPCTrackMappings)
+    * [GetNPCTrackPriority](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-GetNPCTrackPriority)
