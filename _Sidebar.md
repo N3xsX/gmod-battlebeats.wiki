@@ -23,4 +23,5 @@
     * [PreShowNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreShowNotification)
     * [PreHideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreHideNotification)
 * **Tables**
+  * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
   * [excludedTracks](https://github.com/N3xsX/gmod-battlebeats/wiki/excludedTracks)
