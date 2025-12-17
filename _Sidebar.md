@@ -11,3 +11,7 @@
     * [ShouldExcludeTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-ShouldExcludeTrack)
     * [OnTrackSelected](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackSelected)
     * [OnFallbackTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnFallbackTrack)
+  * **Play Track**
+    * [PrePlayTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PrePlayTrack)
+    * [OnTrackEnded](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackEnded)
+    * [OnTrackError](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackError)
