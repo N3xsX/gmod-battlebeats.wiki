@@ -8,6 +8,7 @@
   - `table` – a modified list of packs to use 
   - `boolean` – `true` to merge returned packs with the original list, `false` to replace them entirely
      - Default: `true`
+  - `nil` – defer to default logic
 
 - **Description:**  
 Called before BattleBeats compiles the list of tracks for random selection. Use this hook to add, remove, or modify the available packs dynamically. Returning a table allows you to replace or extend the original pack list   
