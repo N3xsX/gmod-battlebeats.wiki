@@ -2,3 +2,12 @@
 * [Variables](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables)
   * [Default globals](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables%3A-Default-globals)
   * [Developer globals](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables%3A-Developer-globals)
+* [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
+  * **Fade Hooks**
+    * [PreFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreFade)
+    * [PostFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PostFade)
+  * **Random Track Hooks**
+    * [PreBuildTrackList](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreBuildTrackList)
+    * [ShouldExcludeTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-ShouldExcludeTrack)
+    * [OnTrackSelected](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackSelected)
+    * [OnFallbackTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnFallbackTrack)
