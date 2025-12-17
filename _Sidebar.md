@@ -25,3 +25,4 @@
 * **Tables**
   * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
   * [excludedTracks](https://github.com/N3xsX/gmod-battlebeats/wiki/excludedTracks)
+  * [musicPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/musicPacks)
