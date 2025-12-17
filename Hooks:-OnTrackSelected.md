@@ -6,6 +6,7 @@
 
 - **Return Value:**  
   - `string` – optionally return a different track to override the selection
+  - `nil` – defer to default logic
 
 - **Description:**  
 Called when BattleBeats randomly selects a track from the filtered list. Use this hook to override the selection  
