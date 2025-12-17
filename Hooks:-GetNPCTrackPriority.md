@@ -15,7 +15,7 @@ By default, BattleBeats derives priority from NPC mappings by selecting the lowe
 - **Usage Example:**
 ```lua
 hook.Add("BattleBeats_GetNPCTrackPriority", "CustomNPCPriority", function(track)
-    if track == "sound/battlebeats/boss/theme.mp3" then
+    if track == "sound/battlebeats/mypack/combat/boss_theme.mp3" then
         return 1 -- always highest priority
     end
 end)
