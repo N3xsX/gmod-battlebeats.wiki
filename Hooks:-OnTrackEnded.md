@@ -26,7 +26,7 @@ If `reason` is `"error"`, any return value is ignored. Use 'BattleBeats_OnTrackE
 ```lua
 hook.Add("BattleBeats_OnTrackEnded", "CustomEndLogic", function(track, reason, priority)
     if reason == "stopped" then
-        return "backup_track"
+        return "sound/backup_track.mp3"
     end
 
     if reason == "finished" and priority then
