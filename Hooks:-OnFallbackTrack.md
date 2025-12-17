@@ -6,6 +6,7 @@
 
 - **Return Value:**  
   - `string` – optionally return a different track to override the fallback  
+  - `nil` – defer to default logic
 
 - **Description:**  
 Called when all normal tracks are excluded and BattleBeats must select a fallback track. Use this hook to enforce a specific fallback track  
