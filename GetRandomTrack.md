@@ -32,7 +32,7 @@
       (`lastCombatTrack` or `lastAmbienceTrack`) is skipped to prevent immediate repetition
   * Returns the final selected track path as a string
 
-**Usage Example**
+* **Usage Example**
 
 ```lua
 local track = BATTLEBEATS.GetRandomTrack(BATTLEBEATS.currentPacks, true, BATTLEBEATS.excludedTracks)
