@@ -9,6 +9,7 @@
     * [GetRandomTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/GetRandomTrack)
     * [FadeMusic](https://github.com/N3xsX/gmod-battlebeats/wiki/FadeMusic)
   * **Notification**
+    * [ShowTrackNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/ShowTrackNotification)
     * [HideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/HideNotification)
 * [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
   * **Fade Hooks**
