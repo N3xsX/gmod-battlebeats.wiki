@@ -11,6 +11,8 @@
   * **Notification**
     * [ShowTrackNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/ShowTrackNotification)
     * [HideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/HideNotification)
+  * **Utilities**
+    * [FormatTime](https://github.com/N3xsX/gmod-battlebeats/wiki/FormatTime)
 * [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
   * **Fade Hooks**
     * [PreFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreFade)
