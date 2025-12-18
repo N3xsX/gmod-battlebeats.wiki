@@ -2,6 +2,10 @@
 * [Variables](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables)
   * [Default globals](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables%3A-Default-globals)
   * [Developer globals](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables%3A-Developer-globals)
+* **Functions**
+  * **Main Functions**
+    * [PlayNextTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/PlayNextTrack)
+    * [FadeMusic](https://github.com/N3xsX/gmod-battlebeats/wiki/FadeMusic)
 * [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
   * **Fade Hooks**
     * [PreFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreFade)
