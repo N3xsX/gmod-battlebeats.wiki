@@ -31,7 +31,7 @@ Handles music state transitions internally and updates playback-related data use
   * Respects excluded tracks
   * If `noFade` is not set or is `false`, calls `FadeMusic` internally for smooth fade-in
 
-**Usage Example**
+* **Usage Example**
 
 ```lua
 BATTLEBEATS.PlayNextTrack("sound/ambient/city_night.mp3", 30)
