@@ -23,7 +23,7 @@
     * Uses master volume when `isPreview` is set to `true`
   * Includes a failsafe timer triggered three times per `fadeTime` interval
 
-**Usage Example**
+* **Usage Example**
 
 ```lua
 BATTLEBEATS.FadeMusic(BATTLEBEATS.currentStation, true)
