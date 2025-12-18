@@ -30,7 +30,7 @@
     * Hides any active notification after a short delay
     * Calls `errCallback`, if provided, with error details
 
-**Usage Example**
+* **Usage Example**
 
 ```lua
 BATTLEBEATS.PlayNextTrackPreview("sound/mymusic.mp3",)
