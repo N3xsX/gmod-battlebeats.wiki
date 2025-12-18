@@ -5,6 +5,7 @@
 * **Functions**
   * **Main Functions**
     * [PlayNextTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/PlayNextTrack)
+    * [PlayNextTrackPreview](https://github.com/N3xsX/gmod-battlebeats/wiki/PlayNextTrackPreview)
     * [GetRandomTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/GetRandomTrack)
     * [FadeMusic](https://github.com/N3xsX/gmod-battlebeats/wiki/FadeMusic)
 * [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
