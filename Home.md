@@ -1,1 +1,2 @@
-BattleBeats is a client-side music management framework for Garry’s Mod, designed for precise control over ambient and combat tracks. It exposes a flexible API through the BATTLEBEATS table, allowing developers to dynamically play, stop, and manipulate music in response to in-game events. While primarily standalone, it provides hooks and utilities to integrate with other systems if needed
+# Note 
+### All stuff listed on this wiki is client sided
