@@ -5,8 +5,8 @@
   2. `isCombat` (`boolean`) – whether the track list is for combat music (`true`) or ambient music (`false`)  
 
 - **Return Value:**  
-  - `table` – a modified list of packs to use 
-  - `boolean` – `true` to merge returned packs with the original list, `false` to replace them entirely
+  1. `table` – a modified list of packs to use 
+  2. `boolean` – `true` to merge returned packs with the original list, `false` to replace them entirely
      - Default: `true`
   - `nil` – defer to default logic
 
