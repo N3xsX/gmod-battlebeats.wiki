@@ -6,8 +6,8 @@
 
 * **Return Value**
 
-  * `string` – Track name with the pack prefix removed
-  * `string` – Detected pack type (`"battlebeats"`, `"nombat"`, `"sbm"`, `"16th"`, `"amusic"`, `"dynamo"`, `"mp3p"`, or `"na"` if none matched)
+  1. `string` – Track name with the pack prefix removed
+  2. `string` – Detected pack type (`"battlebeats"`, `"nombat"`, `"sbm"`, `"16th"`, `"amusic"`, `"dynamo"`, `"mp3p"`, or `"na"` if none matched)
 
 * **Description**  
   Removes known pack prefixes from a track name and identifies the pack type.
