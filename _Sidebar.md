@@ -35,6 +35,8 @@
   * **Notification**
     * [PreShowNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreShowNotification)
     * [PreHideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreHideNotification)
+  * **Loading**
+    * [PreLoadPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreLoadPacks)
 * **Tables**
   * [musicPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/musicPacks)
   * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
