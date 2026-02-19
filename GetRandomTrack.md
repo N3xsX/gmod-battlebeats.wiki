@@ -16,7 +16,7 @@
     * `isCombat` is `false` and ambient tracks are disabled (`enableAmbient:GetBool() == false`)
     * No packs are provided
 
-* **Description**
+* **Description**  
   Selects a random music track based on the current combat state and available music packs.
   This function is the core track selection mechanism used internally by `BATTLEBEATS.PlayNextTrack`
 
