@@ -14,10 +14,7 @@
 * **Behavior**
 
   * Removes directory paths, leaving only the file name
-  * Strips common audio file extensions:
-    * `.mp3`
-    * `.ogg`
-    * `.wav`
+  * Strips audio file extensions
   * Removes numeric suffixes at the end of the file name (e.g `_001`)
   * Capitalizes words and fixes basic punctuation for improved readability
   * Ensures consistent formatting regardless of the original file naming style
