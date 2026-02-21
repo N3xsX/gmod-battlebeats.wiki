@@ -5,7 +5,7 @@
   2. `isCombat` (`boolean`) – whether the track list is for combat music (`true`) or ambient music (`false`)  
 
 - **Return Value:**  
-  1. `table` – a modified list of packs to use 
+  - `table` – a modified list of packs to use 
   - `nil` – defer to default logic
 
 - **Description:**  
