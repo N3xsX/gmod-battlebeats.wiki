@@ -7,8 +7,9 @@
 
 * **Return Value**
 
-  1. `baseDirs` (`table`) - (Optional) Custom list of directories to override defaults
-  2. `dirHandlers` (`table`) - (Optional) Custom directory handlers to override defaults
+  1. `baseDirs` (`table`) - Custom list of directories to override defaults
+  2. `dirHandlers` (`table`) - Custom directory handlers to override defaults
+  *  `nil` - defer to default logic
 
 * **Description**  
   Hook called before BattleBeats scans and loads music packs.
