@@ -28,6 +28,9 @@
     * [PrePlayTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PrePlayTrack)
     * [OnTrackEnded](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackEnded)
     * [OnTrackError](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-OnTrackError)
+  * **Volume Control**
+    * [PreAdjustVolume](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreAdjustVolume)
+    * [PostAdjustVolume](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PostAdjustVolume)
   * **NPC Tracks**
     * [SelectNPCTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-SelectNPCTrack)
     * [GetNPCTrackMappings](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-GetNPCTrackMappings)
