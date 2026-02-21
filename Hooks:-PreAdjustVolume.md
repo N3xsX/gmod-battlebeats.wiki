@@ -2,7 +2,7 @@
 
 * **Arguments**
 
-  1. `track` (`string`) - Path to the track currently being processed (may be `nil` or empty)
+  1. `track` (`string`) - Path to the track currently being processed
   2. `targetVolume` (`number`) - Calculated base volume before pack and track multipliers are applied
 
 * **Return Value**
