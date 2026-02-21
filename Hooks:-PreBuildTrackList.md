@@ -15,6 +15,6 @@ Called before BattleBeats compiles the list of tracks for random selection. Retu
 ```lua
 hook.Add("BattleBeats_PreBuildTrackList", "AddCustomPack", function(packs, isCombat)
     local extraPacks = { ["BattleBeats - Devil May Cry 5"] = true }
-    table.Add(packs, extraPacks)
+    table.Merge(packs, extraPacks)
     return packs
 end)
