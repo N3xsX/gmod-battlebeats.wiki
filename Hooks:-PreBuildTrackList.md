@@ -1,7 +1,7 @@
 ### `BattleBeats_PreBuildTrackList`
 
 - **Arguments:**  
-  1. `packs` (`table`) - a table of packs available for selection (for the most part, it's the BATTLEBEATS.currentPacks table)  
+  1. `packs` (`table`) - a table of packs available for selection (for the most part, it's the `BATTLEBEATS.currentPacks` table)  
   2. `isCombat` (`boolean`) - whether the track list is for combat music (`true`) or ambient music (`false`)  
 
 - **Return Value:**  
