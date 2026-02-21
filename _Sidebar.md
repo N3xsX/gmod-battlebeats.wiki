@@ -15,7 +15,7 @@
     * [FormatTime](https://github.com/N3xsX/gmod-battlebeats/wiki/FormatTime)
     * [FormatTrackName](https://github.com/N3xsX/gmod-battlebeats/wiki/FormatTrackName)
     * [stripPackPrefix](https://github.com/N3xsX/gmod-battlebeats/wiki/stripPackPrefix)
-* [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks)  
+* **Hooks** 
   * **Fade Hooks**
     * [PreFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreFade)
     * [PostFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PostFade)
