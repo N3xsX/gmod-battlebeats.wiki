@@ -22,6 +22,6 @@
 * **Usage Example**
 
 ```lua
-local name = BATTLEBEATS.FormatTrackName("sound/battlebeats/combat/urban theme_001.mp3")
+local name = BATTLEBEATS.FormatTrackName("sound/btb/combat/urban theme_001.mp3")
 print(name) -- Urban Theme
 ```
