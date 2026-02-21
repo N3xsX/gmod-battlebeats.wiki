@@ -1,13 +1,13 @@
 ### `BattleBeats_PreStartBattleBeats`
 
-* **Arguments:**
+* **Arguments**
 
   1. `savedPacks` (`string`) - JSON string representing the list of previously selected music packs
 
 * **Return Value**
 
   * `boolean` - Returning `true` prevents BattleBeats from loading saved packs and automatically starting playback
-  * `nil` - Default behavior; BattleBeats proceeds to load saved packs normally
+  * `nil` - defer to default logic
 
 * **Description**  
   Hook called before BattleBeats loads saved music packs at startup.
