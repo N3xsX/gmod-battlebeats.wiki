@@ -8,6 +8,7 @@
     * [PlayNextTrackPreview](https://github.com/N3xsX/gmod-battlebeats/wiki/PlayNextTrackPreview)
     * [GetRandomTrack](https://github.com/N3xsX/gmod-battlebeats/wiki/GetRandomTrack)
     * [FadeMusic](https://github.com/N3xsX/gmod-battlebeats/wiki/FadeMusic)
+    * [adjustVolume](https://github.com/N3xsX/gmod-battlebeats/wiki/adjustVolume)
   * **Notification**
     * [ShowTrackNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/ShowTrackNotification)
     * [HideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/HideNotification)
