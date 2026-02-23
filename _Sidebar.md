@@ -48,3 +48,4 @@
   * [excludedTracks](https://github.com/N3xsX/gmod-battlebeats/wiki/excludedTracks)
   * [npcTrackMappings](https://github.com/N3xsX/gmod-battlebeats/wiki/npcTrackMappings)
   * [trackToPack](https://github.com/N3xsX/gmod-battlebeats/wiki/trackToPack)
+  * [packVolume & trackVolume](https://github.com/N3xsX/gmod-battlebeats/wiki/packVolume-&-trackVolume)
