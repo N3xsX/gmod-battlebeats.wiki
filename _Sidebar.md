@@ -42,6 +42,9 @@
   * **Loading**
     * [PreLoadPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreLoadPacks)
     * [PreStartBattleBeats](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreStartBattleBeats)
+  * **UI**
+    * [BuildPackPanel](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-BuildPackPanel)
+    * [ModifyPackPanel](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-ModifyPackPanel)
 * **Tables**
   * [musicPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/musicPacks)
   * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
