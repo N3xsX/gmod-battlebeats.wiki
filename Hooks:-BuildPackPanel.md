@@ -34,7 +34,7 @@
 * **Template**
 
 ```lua
-hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_PanelTemplate", function(panel, packName, packData)
+hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_PanelTemplate", function(panel, packName, packData) -- remember to change hook identifier!
     if not packData.wsid or packData.wsid ~= "your_addon_id" then return end
 
     --do stuff here
@@ -48,7 +48,7 @@ end)
 
 ```lua
 local mat = Material("btbcptest.jpg")
-hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_TestPanel", function(panel, packName, packData)
+hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_TestPanel", function(panel, packName, packData) -- remember to change hook identifier!
     if not packData.wsid or packData.wsid ~= "3556630048" then return end
     panel.Paint = function(self, w, h)
         surface.SetDrawColor(255, 255, 255, 255)
@@ -91,6 +91,10 @@ hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_TestPanel", function(panel, 
     return panel
 end)
 ```
-* **Example Image**
+* **Output**
 <img width="1066" height="323" alt="Screenshot_266" src="https://github.com/user-attachments/assets/37a43a69-afd0-43a9-8b63-df368668328d" />
 
+---
+
+* **Example of use in one of my packs:** [Zenless Zone Zero](https://steamcommunity.com/sharedfiles/filedetails/?id=3457857973)
+<img width="980" height="183" alt="Screenshot_299" src="https://github.com/user-attachments/assets/8a83bbd7-2fbf-4b69-9661-314a9bbea349" />
