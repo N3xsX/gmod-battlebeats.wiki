@@ -64,7 +64,7 @@ hook.Add("BattleBeats_BuildPackPanel", "BattleBeats_TestPanel", function(panel, 
     btn:SetText("toggle pack")
     btn:SetSize(120, 30)
     btn:SetPos(800, 25)
-    btn.packPanel = panel
+    btn.packPanel = panel -- remember to assign each element to packPanel, otherwise the panel will lose focus when hovering over this element
     btn.DoClick = function()
         if BATTLEBEATS.currentPacks[packName] then -- disable the pack (this will automaticly save when UI will close)
             BATTLEBEATS.currentPacks[packName] = nil
