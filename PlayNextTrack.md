@@ -4,8 +4,8 @@
 
   1. `track` (`string`) - Path to the track file, relative to the `sound/` directory
   2. `time` (`number`) - Playback start time in seconds. If omitted, playback starts from the beginning (optional)
-  3. `cFadeIn` (`number`) - Range: 0–10. Controls the fade-in duration of the incoming track
-  4. `cFadeOut` (`number`) - Range: 0–10. Controls the fade-out duration of the currently playing track
+  3. `cFadeIn` (`number`) - Range: 0–10. Controls the fade-in duration of the incoming track (optional)
+  4. `cFadeOut` (`number`) - Range: 0–10. Controls the fade-out duration of the currently playing track (optional)
   5. `priority` (`number`) - Determines track importance when saving mapped track data. Higher values take precedence over lower ones (optional)
 
 - **Return Value**
