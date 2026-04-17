@@ -2,16 +2,18 @@
 
 - **Arguments:**  
   1. `track` (`string`) – the track that is about to be played  
-  2. `time` (`number`) – optional start time in seconds  
-  3. `noFade` (`boolean`) – whether the track should skip fade logic  
-  4. `priority` (`number`) – playback priority  
+  2. `time` (`number`) – start time in seconds  
+  3. `cFadeIn` (`number`) - fade-in duration of the incoming track
+  4. `cFadeOut` (`number`) - fade-out duration of the currently playing track
+  5. `priority` (`number`) – playback priority  
 
 - **Return Value:**  
   - `true` – cancel playback entirely  
   - `table` – override playback parameters (optional):  
     - `track` (`string`) – override track  
     - `time` (`number`) – override start time  
-    - `noFade` (`boolean`) – override fade behavior  
+    - `cFadeIn` (`number`) - override fade-in duration of the incoming track
+    - `cFadeOut` (`number`) - override fade-out duration of the currently playing track
     - `priority` (`number`) – override track priority (used in NPC mappings) 
   - `nil` – defer to default logic
 
@@ -20,7 +22,7 @@ Called immediately before BattleBeats starts playing a track. This hook allows f
 
 - **Usage Example:**
 ```lua
-hook.Add("BattleBeats_PrePlayTrack", "ModifyPlayback", function(track, time, noFade, priority)
+hook.Add("BattleBeats_PrePlayTrack", "ModifyPlayback", function(track, time, cFadeIn, cFadeOut, priority)
     return {
         track = "sound/mytrack.mp3",
         time = 30,
