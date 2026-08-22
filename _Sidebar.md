@@ -40,7 +40,6 @@
     * [PreShowNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreShowNotification)
     * [PreHideNotification](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreHideNotification)
   * **Loading**
-    * [PreLoadPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreLoadPacks)
     * [PreStartBattleBeats](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-PreStartBattleBeats)
   * **UI**
     * [BuildPackPanel](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks:-BuildPackPanel)
