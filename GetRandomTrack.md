@@ -4,9 +4,8 @@
 
   1. `packs` (`table`) – Table of music packs to choose tracks from
   2. `isCombat` (`boolean`) – Whether to select a combat or ambient track
-  3. `excluded` (`table`) – Table of tracks that should be excluded from selection
-  4. `lastTrack2` (`string`) – Internal use only (ignore) (optional)
-  5. `exclusivePlayOnly` (`boolean`) – Internal use only (ignore) (optional)
+  3. `lastTrack2` (`string`) – Internal use only (ignore) (optional)
+  4. `exclusivePlayOnly` (`boolean`) – Internal use only (ignore) (optional)
 
 * **Return Value**
 
@@ -23,7 +22,6 @@
 * **Behavior**
 
   * Iterates through the provided packs and builds a list of valid tracks based on `isCombat`
-  * Automatically skips tracks listed in the `excluded` table
   * **Exclusion fallback:**
     * If all available tracks are excluded, a random track from the full track list is selected
     * Displays a notification warning the player that exclusions were ignored
@@ -35,7 +33,7 @@
 * **Usage Example**
 
 ```lua
-local track = BATTLEBEATS.GetRandomTrack(BATTLEBEATS.currentPacks, true, BATTLEBEATS.excludedTracks)
+local track = BATTLEBEATS.GetRandomTrack(BATTLEBEATS.currentPacks, true)
 
 if track then
     print("Selected track:", track)
