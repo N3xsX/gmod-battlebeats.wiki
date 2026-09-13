@@ -45,5 +45,4 @@
 * **Tables**
   * [musicPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/musicPacks)
   * [currentPacks](https://github.com/N3xsX/gmod-battlebeats/wiki/currentPacks)
-  * [trackToPack](https://github.com/N3xsX/gmod-battlebeats/wiki/trackToPack)
   * [packVolume & trackVolume](https://github.com/N3xsX/gmod-battlebeats/wiki/packVolume-&-trackVolume)
