@@ -1,9 +1,3 @@
-### `BATTLEBEATS.disableFade`
-
-- **Type:** `boolean`
-- **Default:** `false`
-- **Description:** If `true`, disables fade transitions between tracks
-
 ### `BATTLEBEATS.disableSwitch`
 
 - **Type:** `boolean`
@@ -21,9 +15,3 @@
 - **Type:** `boolean`
 - **Default:** `false`
 - **Description:** Disables the internal timer used for periodic track state checks
-
-### `BATTLEBEATS.volumeOverride`
-
-- **Type:** `boolean`
-- **Default:** `false`
-- **Description:** When set to `true`, disables internal timers that would automatically restore track volumes based on convar settings
