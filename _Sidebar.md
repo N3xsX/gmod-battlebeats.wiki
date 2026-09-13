@@ -18,7 +18,6 @@
     * [stripPackPrefix](https://github.com/N3xsX/gmod-battlebeats/wiki/stripPackPrefix)
 * **Hooks** 
   * **Fade Hooks**
-    * [PreFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreFade)
     * [PostFade](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PostFade)
   * **Random Track Hooks**
     * [PreBuildTrackList](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks%3A-PreBuildTrackList)
