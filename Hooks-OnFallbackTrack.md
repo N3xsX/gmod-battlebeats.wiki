@@ -16,3 +16,5 @@ Called when all normal tracks are excluded and BattleBeats must select a fallbac
 hook.Add("BattleBeats_OnFallbackTrack", "CustomFallback", function(track, isCombat)
     return "sound/safefallback/fallback.mp3" -- always use this track as fallback
 end)
+
+```

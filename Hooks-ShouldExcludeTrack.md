@@ -20,3 +20,5 @@ hook.Add("BattleBeats_ShouldExcludeTrack", "CustomExclusion", function(track, ha
         return false -- force include this track
     end
 end)
+
+```

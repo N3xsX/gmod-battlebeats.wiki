@@ -28,3 +28,5 @@ hook.Add("BattleBeats_PreShowNotification", "CustomNotification", function(track
         type = 2
     }
 end)
+
+```

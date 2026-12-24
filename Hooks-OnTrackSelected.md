@@ -18,3 +18,5 @@ hook.Add("BattleBeats_OnTrackSelected", "ForceSpecialTrack", function(track, isC
         return "sound/battlebeats/cyberpunk2077/ambient/phantom liberty.mp3" -- always play this track during combat
     end
 end)
+
+```

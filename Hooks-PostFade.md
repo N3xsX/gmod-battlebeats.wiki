@@ -19,3 +19,4 @@ hook.Add("BattleBeats_PostFade", "OnFadeComplete", function(station, fadeIn)
         print("Fade in complete for station: " .. station:GetFileName())
     end
 end)
+```

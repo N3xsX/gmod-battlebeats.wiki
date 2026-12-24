@@ -21,7 +21,10 @@
   * Determines target volume based on context:
     * Uses ambient or combat volume settings during normal playback
     * Uses master volume when `isPreview` is set to `true`
-  * Includes a failsafe timer triggered three times per `fadeTime` interval
+  * Fading is processed in a `Think` hook
+  * Fading out stops the station when the fade ends
+  * Applies instantly if `fadeTime` is `0` or fading is disabled
+  * Runs `BattleBeats_PostFade` when done
 
 * **Usage Example**
 

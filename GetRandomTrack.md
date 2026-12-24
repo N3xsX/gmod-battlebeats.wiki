@@ -4,8 +4,8 @@
 
   1. `packs` (`table`) – Table of music packs to choose tracks from
   2. `isCombat` (`boolean`) – Whether to select a combat or ambient track
-  3. `lastTrack2` (`string`) – Internal use only (ignore) (optional)
-  4. `exclusivePlayOnly` (`boolean`) – Internal use only (ignore) (optional)
+  3. `previousTrack` (`string`) – Track whose pack is used when exclusive play applies (optional)
+  4. `exclusivePlayOnly` (`boolean`) – Restrict the choice to the pack of `previousTrack`, if the player has exclusive play enabled (optional)
 
 * **Return Value**
 
@@ -21,14 +21,12 @@
 
 * **Behavior**
 
-  * Iterates through the provided packs and builds a list of valid tracks based on `isCombat`
-  * **Exclusion fallback:**
-    * If all available tracks are excluded, a random track from the full track list is selected
-    * Displays a notification warning the player that exclusions were ignored
-  * **Repeat avoidance:**
-    * If more than one valid track is available, the previously played track
-      (`lastCombatTrack` or `lastAmbienceTrack`) is skipped to prevent immediate repetition
-  * Returns the final selected track path as a string
+  * Runs `BattleBeats_PreBuildTrackList`, then collects ambient or combat tracks from the packs
+  * Skips tracks excluded by the player (and NPC mapped tracks, if that option is on). `BattleBeats_ShouldExcludeTrack` can override this
+  * Avoids repeating the last track when more than one is available
+  * Applies the player's settings: no-repeat shuffle, random mode (pack balancing) and favorite multiplier
+  * Runs `BattleBeats_OnTrackSelected`
+  * If every track is excluded, picks a random one, runs `BattleBeats_OnFallbackTrack` and shows a warning
 
 * **Usage Example**
 

@@ -14,7 +14,7 @@
     - `time` (`number`) – override start time  
     - `cFadeIn` (`number`) - override fade-in duration of the incoming track
     - `cFadeOut` (`number`) - override fade-out duration of the currently playing track
-    - `priority` (`number`) – override track priority (used in NPC mappings) 
+    - `priority` (`number` or `string`) – override track priority (used in NPC mappings) 
   - `nil` – defer to default logic
 
 - **Description:**  
@@ -28,3 +28,5 @@ hook.Add("BattleBeats_PrePlayTrack", "ModifyPlayback", function(track, time, cFa
         time = 30,
     }
 end)
+
+```

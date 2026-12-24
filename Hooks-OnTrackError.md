@@ -24,3 +24,5 @@ hook.Add("BattleBeats_OnTrackError", "CustomErrorHandler", function(track, errCo
         return true -- ignore error and stop autoplay
     end
 end)
+
+```

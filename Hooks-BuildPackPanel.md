@@ -29,7 +29,8 @@
     * `panel.fadeTargets` is a table containing UI elements that should fade in when the panel is hovered and fade out when it is not
     * Any buttons or UI elements that should participate in the hover fade effect must be included in this table
 
->⚠️ If BattleBeats debug mode is enabled, custom pack panels created through this hook will not be displayed
+>⚠️ The hook does not run for playlists, in debug mode, or when the player disabled custom pack panels  
+>⚠️ An invalid panel or one without `fadeTargets` is rejected and the default panel is used
 
 * **Template**
 

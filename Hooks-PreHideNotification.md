@@ -15,3 +15,5 @@ Called just before BattleBeats hides the currently visible track notification. T
 hook.Add("BattleBeats_PreHideNotification", "KeepNotificationVisible", function()
     return true -- prevent notification from hiding
 end)
+
+```

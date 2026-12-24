@@ -27,3 +27,17 @@
 - **Type:** `Panel`
 - **Default:** `nil`
 - **Description:** The main UI frame for BattleBeats, if currently created
+### `BATTLEBEATS.threatLevel`
+
+- **Type:** `number` (`1`-`3`)
+- **Default:** `1`
+- **Description:** Current combat intensity. Stays `1` if dynamic volume is disabled
+
+### `BATTLEBEATS.initialized`
+
+- **Type:** `boolean`
+- **Description:** `true` once packs and saved data are loaded
+
+### `BATTLEBEATS.currentVersion`
+
+- **Type:** `string`

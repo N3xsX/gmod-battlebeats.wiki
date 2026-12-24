@@ -4,7 +4,7 @@
 
   1. `track` (`string`) – Path to the track file, relative to the `sound/` directory
   2. `time` (`number`) – Playback start time in seconds. If omitted, playback starts from the beginning (optional)
-  3. `isLooped` (`boolean`) – If `true`, suppresses preview notifications (optional)
+  3. `isLooped` (`boolean`) – If `true`, suppresses the preview notification (optional)
   4. `errCallback` (`function`) – Callback function called if the track fails to load or play (optional)
 
 * **Return Value**
@@ -33,5 +33,5 @@
 * **Usage Example**
 
 ```lua
-BATTLEBEATS.PlayNextTrackPreview("sound/mymusic.mp3",)
+BATTLEBEATS.PlayNextTrackPreview("sound/mymusic.mp3")
 ```

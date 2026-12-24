@@ -16,3 +16,5 @@ Called before BattleBeats attempts to select a track based on nearby NPCs. This 
 hook.Add("BattleBeats_SelectNPCTrack", "DisableNPCMusic", function()
     return true -- disable NPC based track selection
 end)
+
+```

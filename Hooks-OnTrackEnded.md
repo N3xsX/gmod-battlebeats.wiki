@@ -14,7 +14,8 @@
   - `table` – override next playback parameters:  
     - `track` (`string`) – next track
     - `time` (`number`) – start time  
-    - `noFade` (`boolean`) – disable fade  
+    - `cFadeIn` (`number`) – fade-in duration  
+    - `cFadeOut` (`number`) – fade-out duration  
     - `priority` (`number`) – playback priority  
   - `nil` – defer to default logic
 
@@ -33,3 +34,5 @@ hook.Add("BattleBeats_OnTrackEnded", "CustomEndLogic", function(track, reason, p
         return true -- cancel autoplay for priority tracks
     end
 end)
+
+```

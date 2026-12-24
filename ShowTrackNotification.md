@@ -29,3 +29,4 @@ Calling it without an active station may result in missing or incorrect progress
 ```lua
 BATTLEBEATS.ShowTrackNotification("sound/mymusic/combat/action.ogg", true, false)
 -- This will show as: "Action" in orange color
+```

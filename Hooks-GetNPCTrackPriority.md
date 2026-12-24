@@ -19,3 +19,5 @@ hook.Add("BattleBeats_GetNPCTrackPriority", "CustomNPCPriority", function(track)
         return 1 -- always highest priority
     end
 end)
+
+```

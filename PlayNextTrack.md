@@ -6,7 +6,8 @@
   2. `time` (`number`) - Playback start time in seconds. If omitted, playback starts from the beginning (optional)
   3. `cFadeIn` (`number`) - Range: 0–10. Controls the fade-in duration of the incoming track (optional)
   4. `cFadeOut` (`number`) - Range: 0–10. Controls the fade-out duration of the currently playing track (optional)
-  5. `priority` (`number`) - Determines track importance when saving mapped track data. Higher values take precedence over lower ones (optional)
+  5. `priority` (`number`) - Determines track importance when saving mapped track data. **Lower** values take precedence (optional)
+  6. `properties` (`table`) - `loop` (repeat this track), `noNotification`, `isServer` (ignore the player's trim settings) (optional)
 
 - **Return Value**
 
@@ -18,18 +19,15 @@ Handles music state transitions internally and updates playback-related data use
 
 - **Behavior**
 
-  * Stops and fades out the currently playing station before starting the new track
-  * Updates internal state variables:
-    * `lastAmbienceTrack`
-    * `lastCombatTrack`
-    * stored track length and playback position
-  * Calls to display a track notification if enabled
-  * Creates and manages two timers:
-    * **`BattleBeats_NextTrack`** – starts the next track when the current one finishes
-    * **`BattleBeats_CheckSound`** – monitors playback and restarts the track if it stops unexpectedly
-  * Selects the next track using
-    `GetRandomTrack(BATTLEBEATS.currentPacks, isInCombat, BATTLEBEATS.excludedTracks)`
-  * Respects excluded tracks
+  * Runs `BattleBeats_PrePlayTrack`, which can cancel or modify playback
+  * Fades out the current station and loads the new one
+  * Updates the last ambient/combat track and playback position
+  * Shows a track notification if enabled
+  * Respects the player's trim start/finish for the track
+  * Runs `BattleBeats_OnTrackStarted` once the station is loaded
+  * Creates the timers **`BattleBeats_NextTrack`** and **`BattleBeats_CheckSound`**
+  * When the track ends, runs `BattleBeats_OnTrackEnded`; by default a priority (NPC) track loops, otherwise a random track is picked
+  * Stops playback after repeated load errors (use `battlebeats_restart`)
 
 * **Usage Example**
 

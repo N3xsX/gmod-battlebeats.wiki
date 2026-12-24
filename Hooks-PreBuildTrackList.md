@@ -18,3 +18,5 @@ hook.Add("BattleBeats_PreBuildTrackList", "AddCustomPack", function(packs, isCom
     newPacks["BattleBeats - Devil May Cry 5"] = true
     return newPacks
 end)
+
+```

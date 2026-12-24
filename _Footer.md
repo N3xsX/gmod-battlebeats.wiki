@@ -1,0 +1,1 @@
+[Home](https://github.com/N3xsX/gmod-battlebeats/wiki/Home) · [Functions](https://github.com/N3xsX/gmod-battlebeats/wiki/Functions) · [Hooks](https://github.com/N3xsX/gmod-battlebeats/wiki/Hooks) · [Variables](https://github.com/N3xsX/gmod-battlebeats/wiki/Variables) · [Report an issue](https://github.com/N3xsX/gmod-battlebeats/issues)

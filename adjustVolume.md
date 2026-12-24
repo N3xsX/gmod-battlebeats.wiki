@@ -2,37 +2,27 @@
 
 * **Arguments**
 
-  1. `track` (`string`) - Path to the track being processed (may be `nil` or empty)
-  2. `baseVolume` (`number`) - Optional base volume override. If provided, internal ambient/combat calculation is skipped
-  3. `isPreview` (`boolean`) - If `true`, determines volume type based on the track’s pack classification instead of combat state (optional)
+  1. `track` (`string`) - Track path (may be `nil` or empty)
+  2. `baseVolume` (`number`) - Base volume override (optional)
+  3. `isPreview` (`boolean`) - Currently has no effect on the result (optional)
 
 * **Return Value**
 
-  * `number` - Final adjusted volume value (rounded to two decimal places)
+  * `number` - Final volume, `0`-`10`, rounded to two decimals
 
 * **Description**  
-Calculates the final playback volume for a track based on ambient/combat settings, master volume, pack-level adjustments, track-level adjustments, and custom hooks
+  Calculates the playback volume of a track:
 
-* **Behavior**
+  1. Base volume = `baseVolume`, or (ambient/combat volume based on the track's type) × master volume
+  2. `BattleBeats_PreAdjustVolume`
+  3. Pack multiplier (`BATTLEBEATS.packVolume`) and track multiplier (`vol` in track data), each clamped to `0`-`2`
+  4. `BattleBeats_PostAdjustVolume`
+  5. Global fade multiplier (see `SetFade`)
 
-  * Determines base volume source:
-    * If `isPreview` is `true`, attempts to detect whether the track belongs to ambient or combat category within its pack
-    * Otherwise uses current combat state (`BATTLEBEATS.isInCombat`) to choose between ambient and combat volume
-  * If `baseVolume` is provided, uses it instead of calculating from settings
-  * Calls `BattleBeats_PreAdjustVolume` hook before applying pack and track multipliers
-  * If `track` is `nil` or empty:
-    * Skips pack and track multipliers
-    * Returns rounded base volume
-  * Applies pack-level volume multiplier from `BATTLEBEATS.packVolume`
-    * Multiplier clamped between `0` and `2`
-  * Applies track-level volume multiplier from `BATTLEBEATS.trackVolume`
-    * Multiplier clamped between `0` and `2`
-  * Calls `BattleBeats_PostAdjustVolume` hook after all multipliers are applied
-  * Clamps final volume between `0` and `10`
-  * Rounds final value to two decimal places before returning
+  Without a `track`, only the base (or master) volume and the global fade are used and no hooks run
 
 * **Usage Example**
 
 ```lua
-local volume = BATTLEBEATS.adjustVolume("sound/battlebeats/combat/urban_theme.mp3", nil, false)
+local volume = BATTLEBEATS.adjustVolume("sound/battlebeats/combat/urban_theme.mp3")
 ```
